@@ -45,7 +45,8 @@ make -j$(nproc) CFLAGS="-g -O2 -Wall -Werror -Wno-pointer-sign -Wno-unused-value
   -fno-strict-aliasing -Wno-unknown-pragmas -Wno-uninitialized \
   -Wno-deprecated-declarations -Wno-unused-const-variable \
   -Wno-unused-but-set-variable -Wno-error=discarded-qualifiers \
-  -Wno-error=incompatible-pointer-types -Wno-error=int-conversion"
+  -Wno-error=incompatible-pointer-types -Wno-error=int-conversion \
+  -Wno-error=unused-variable"
 sudo make install
 sudo chmod 4755 /usr/bin/vmware-user-suid-wrapper   # make install drops the setuid bit!
 ```
