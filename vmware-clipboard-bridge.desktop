@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=VMware Clipboard Bridge
+Comment=Mirror Wayland clipboard to X11 CLIPBOARD for VMware Tools (wl-paste --watch)
+# 将 <USER_HOME> 替换为实际路径，例如 /home/yourname
+Exec=sh -c 'sleep 8; exec <USER_HOME>/.local/bin/vmware-clipboard-bridge-watch.sh'
+Terminal=false
+X-GNOME-Autostart-enabled=true
+X-KDE-autostart-phase=2
